@@ -1,0 +1,14 @@
+---
+name: "Logan Auchter"
+slack_handle: "lauchter29@myndrs.com"
+github_handle: "lauchter29-rgb"
+projects: "PCB BOARD"
+
+#PCB BOARD
+## summary
+### I'm making a PCB board that sends a signel to others phones.
+This signel then opens up a website on their phone that simply says my name and little bit of information about me. 
+If they want to they can also just scan the qr code on my card.
+
+##plan
+#### The price of the pcb card is going 29.51. The timeline of the card is going to be 3-5 business days.
